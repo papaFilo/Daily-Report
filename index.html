@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Daily Activity Report - November 2026</title>
+    <title>Daily Activity Report - December 2026</title>
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
         body {
@@ -158,6 +158,26 @@
         .well-image .caption {
             font-size: 13px; color: #4b6a7a; margin-top: 6px;
         }
+        /* ===== GALLERY CARD ===== */
+        .gallery-card .well-header { background: #0f5e3d; }
+        .gallery-card .well-header:hover { background: #0c4a30; }
+        .welltest-full {
+            background: #f8fafc; border: 1px solid #e2e9f0;
+            border-radius: 8px; padding: 14px; text-align: center;
+        }
+        .welltest-full img {
+            width: 100%; height: auto; display: block;
+            border-radius: 6px; border: 1px solid #d0dce6;
+            background: #ffffff;
+        }
+        .welltest-full .gallery-caption {
+            font-size: 14px; color: #4b6a7a; font-weight: 600; margin-top: 10px;
+        }
+        .welltest-full .gallery-placeholder {
+            font-size: 14px; color: #9aaebd; font-style: italic;
+            padding: 80px 20px; background: #ffffff; border-radius: 6px;
+            border: 1px dashed #b0c4d4;
+        }
         .no-result {
             text-align: center; padding: 40px 20px; color: #4b6a7a;
             font-size: 16px; background: #ffffff; border-radius: 10px;
@@ -187,19 +207,19 @@
 
         <h1>
             📋 HIGHLIGHT DAILY ACTIVITIES
-            <small>Field Production Engineering · November 28, 2026</small>
-            <span class="update-date">🔄 Updated: November 28, 2026</span>
+            <small>Field Production Engineering · December 05, 2026</small>
+            <span class="update-date">🔄 Updated: December 05, 2026</span>
         </h1>
 
         <div class="summary-box">
-            <strong>📌 Summary — November 28, 2026:</strong>
+            <strong>📌 Summary — December 05, 2026:</strong>
             <ul>
-                <li><strong>NEB-78</strong> — Started unload to flare pit, SITP 640 psi. Test 20/64"A (WHP 430, FLP 80). Plan MRT 20 &amp; 24/64" to flare prior PBU 18 hrs.</li>
-                <li><strong>SB-D12</strong> — POOH tandem EMR, download data. RIH shifting tools close SSD @5537'MD (success). Plan RIH plug &amp; prong + tubing punch @5470'MD.</li>
-                <li><strong>Panen-D4</strong> — Running test power pack &amp; genset. Waiting pipe support modification &amp; final inspection (est. 29 Nov–1 Dec).</li>
-                <li><strong>NB-3</strong> — Rig mobilization 100%. Coordinated with Project for SRP re-install (~1 week), wellhead spool est. Nov 29.</li>
-                <li><strong>GE-70</strong> — Well test completed. Plan move CTU to BDSi yard for NDT/MPI &amp; maintenance.</li>
-                <li><strong>GE-69</strong> — Cash advance routing approval in Jakarta, monitoring process.</li>
+                <li><strong>NEB-27 &amp; NEB-32 (Bubble Issue)</strong> — NEB-27: PX plug &amp; prong set OK, bleed off casing no build up, BPV set unsuccessful. NEB-32: casing released to 0 psig, clamp repair 50%.</li>
+                <li><strong>NEB-100 (Change Zone)</strong> — Surface MRT completed: 20/64" (349 MSCFD), 24/64" (414 MSCFD), 28/64" (416 MSCFD). Reduced choke back to 24/64".</li>
+                <li><strong>SB-1 (Change Zone)</strong> — FBHP stopped after 1 hr (0 MCFD, no liquid). Continue SBHP ~16 hrs. Plan POOH EMR &amp; plug/prong.</li>
+                <li><strong>Panen-D4</strong> — Increased SPM 3.5→4 (63 BFPD). Unloading completion fluid est. 12 days, remaining 11 days.</li>
+                <li><strong>NB-3</strong> — Continue install SRP. Est. commissioning <strong>Dec 7</strong>.</li>
+                <li><strong>GE-69</strong> — Waiting cash advance transfer from Finance Jakarta (est. Dec 3–4).</li>
             </ul>
         </div>
 
@@ -224,10 +244,10 @@
 
         <!-- ===== WELL CARDS ===== -->
 
-        <!-- NEB-78 -->
-        <div class="well-card" data-name="NEB-78" data-status="Slickline-ongoing">
+        <!-- NEB-27 & NEB-32 -->
+        <div class="well-card" data-name="NEB-27 NEB-32" data-status="Slickline-ongoing">
             <div class="well-header" onclick="toggleWell(this)">
-                <h2>🛢️ NEB-78 <small style="font-size:13px;font-weight:400;opacity:.8;">(Pressure Survey)</small></h2>
+                <h2>🛢️ NEB-27 &amp; NEB-32 <small style="font-size:13px;font-weight:400;opacity:.8;">(Bubble Issue)</small></h2>
                 <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
                     <div class="badge-group">
                         <span class="badge status-slickline">● Slickline-ongoing</span>
@@ -239,36 +259,37 @@
                 <div class="objective">
                     <strong>Objective:</strong>
                     <ul>
-                        <li>Conduct flowing &amp; static pressure survey from interval LTAF-B: 5422'–5430' (8') &amp; 5436'–5442' (6') prior data acquisition.</li>
+                        <li>Identification of bubble prior to coordinate with Drilling &amp; Prod Eng Jakarta team, ensuring well integrity &amp; securing bubble.</li>
                     </ul>
                 </div>
                 <div class="well-meta">
-                    <span>📅 Nov 26 – Nov 28</span>
-                    <span>📍 Pressure Survey</span>
+                    <span>📅 Dec 01 – Dec 04</span>
+                    <span>📍 Bubble Issue · NEB#7 Pad</span>
                 </div>
                 <div class="activity-timeline">
-                    <div class="activity-item"><span class="activity-date">Nov 26</span><span class="activity-desc">Mobilized slickline unit from Sabar-D4 to NEB-78. Plan mobilize crane, install scaffolding &amp; temporary line for flowing survey.</span></div>
-                    <div class="activity-item"><span class="activity-date">Nov 27</span><span class="activity-desc">R/U slickline, <span class="highlight">PCE test 3000 psig hold 10 min, OK</span>. Installed temporary wellhead spool + scaffolding. R/U lubricator &amp; BOP, RIH 2.83" GC (stop X-over 4460'wlm/4474'MD), RIH 2.35" GC (stop X-nipple 5145'wlm/5161'MD), RIH 2.25" GC (stop XN 5368'wlm/5384'MD), RIH 2" GC to EOT tubing 5373'wlm/5389'MD — pass to 5 ft at 5378'wlm/5394'MD. L/D lubricator.</span></div>
-                    <div class="activity-item"><span class="activity-date">Nov 28</span><span class="activity-desc">Started unload to flare pit, <span class="highlight">SITP 640 psi</span>. Reduce choke gradually wide open → 20/64"A. Switch to separator test choke 20/64"A (WHP 430, FLP 80 psi). R/U lubricator, RIH dummy EMR gauge @5368'wlm/5384'MD, POOH. L/D lubricator. Line-up result test 20/64"A: Gas/cond/fluid not yet recorded, CO₂ 23.15% mol, separator V-140.</span></div>
-                </div>
-                <div class="well-image">
-                    <img src="image/NEB-78.png" alt="NEB-78 Test">
-                    <div class="caption">📊 Hasil testing NEB-78 — November 2026</div>
+                    <div class="activity-item"><span class="activity-date">Dec 01</span><span class="activity-desc">Assign wellhead specialist &amp; joint assessment with Production &amp; HSE team. <strong>NEB-27:</strong> WHP 470 psig, CP 440 psig. Bubble 1 between casing 9 5/8"–13 3/8" (LEL not detected), Bubble 2 outside casing 20" near cellar wall (suspected shallow formation). <strong>NEB-32:</strong> WHP 480 psig, CP 720 psig. Bubble 1 between casing 9 5/8"–13 3/8" (suspected broken old clamp), Bubble 2 outside casing 20" (suspected shallow formation).</span></div>
+                    <div class="activity-item"><span class="activity-date">Dec 02</span><span class="activity-desc">Coordination meeting. Plan secure bubble: bleed off casing pressure, assessment shut-in &amp; temporary isolate by plug &amp; prong &amp; BPV, clean up cellar box, fabricate clamp NEB-27 &amp; repair clamp NEB-32. Move 15 jts tubing 2 7/8" ex-workstring (HSE recommends new tubing, plan issue 12 jts new). Move crane to location.</span></div>
+                    <div class="activity-item"><span class="activity-date">Dec 03</span><span class="activity-desc"><strong>NEB-27:</strong> Wellhead integrity test (WHP 470, CP 470, lower CP 470). 9 5/8" SOL to 900 psig good; 9" seal body pack off <span class="highlight">leaking</span>; 9" seal body TBG hanger to 3000 psig hold 10 min → 2600 psig; 3K x 3/8" tree adapter flange to 3000 psig → 2600 psig; 3" SBMS RX 31 to 3000 psig → 2800 psig. <strong>NEB-32:</strong> Wellhead integrity test (WHP 480, CP 580, lower CP 0). All tests 3000 psig <span class="highlight">good</span>.</span></div>
+                    <div class="activity-item"><span class="activity-date">Dec 03</span><span class="activity-desc"><strong>NEB-27:</strong> WHP 470 &amp; CP 500 psig, bleed off casing stable 450 psig in 10 min, burn gas at flare pit. Install scaffolding, shut in well, RIH GC 2.35" to X nipple (4640'wl/4646'MD), no liquid above X nipple. BOL well WHP 470, FLP 430, 110°F flow to BGP. <strong>NEB-32:</strong> Drained cellar box, observed bubble from 9 5/8"–13 3/8" casing, suspected leaking at rubber clamp.</span></div>
+                    <div class="activity-item"><span class="activity-date">Dec 04</span><span class="activity-desc"><strong>NEB-27:</strong> Shut in well. RIH PX plug &amp; prong at X nipple, set <span class="highlight">OK</span>. Bleed off SITP 650→550 psig, no build up, confirmed set properly. Attempted to set BPV 3" FMC several times unsuccess, close master valve, last SITP 400 psig. Release gas upper casing SICP 480→0 psig in 10 min (observe 15 min, no build up), lower casing SICP 470→0 psig in 10 min (no build up), SITP still 400 psig. <strong>NEB-32:</strong> Drain cellar box. Released casing CP 580→0 psig in 30 min, observe OK. Dismantled existing clamp &amp; mobilize to fabshop. Repair existing clamp <span class="highlight">progress 50%</span>.</span></div>
                 </div>
                 <div class="plan-section"><strong>📌 Plan:</strong>
                     <ul>
-                        <li>RIH quartz EMR, unload well to flare pit.</li>
-                        <li>Continue MRT (choke 20/64" &amp; 24/64") to flare pit prior PBU for 18 hours.</li>
-                        <li>Crane will be utilized to support BGP operation first.</li>
+                        <li>Bleed off casing pressure NEB-27 &amp; NEB-32.</li>
+                        <li>On-site risk assessment to continue job.</li>
+                        <li>Install scaffolding &amp; conduct slickline program isolate wells NEB-27 &amp; NEB-32 (depend on bleed off result &amp; discussion with Drilling &amp; Prod Eng Jakarta).</li>
+                        <li>Clean up cellar box NEB-27 &amp; NEB-32 (depend on risk assessment) prior ensure bubble source.</li>
+                        <li>NEB-27: clean up &amp; manual digging cellar box for check leaking area, measure size, fabricate &amp; install new casing clamp.</li>
+                        <li>NEB-32: continue repair and re-install casing clamp.</li>
                     </ul>
                 </div>
             </div>
         </div>
 
-        <!-- SB-D12 -->
-        <div class="well-card" data-name="SB-D12" data-status="Slickline-ongoing">
+        <!-- NEB-100 -->
+        <div class="well-card" data-name="NEB-100" data-status="Slickline-ongoing">
             <div class="well-header" onclick="toggleWell(this)">
-                <h2>🛢️ SB-D12 <small style="font-size:13px;font-weight:400;opacity:.8;">(Change Zone)</small></h2>
+                <h2>🛢️ NEB-100 <small style="font-size:13px;font-weight:400;opacity:.8;">(Change Zone)</small></h2>
                 <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
                     <div class="badge-group">
                         <span class="badge status-slickline">● Slickline-ongoing</span>
@@ -280,37 +301,40 @@
                 <div class="objective">
                     <strong>Objective:</strong>
                     <ul>
-                        <li>Conduct FGS across existing producing zones (LTAF CGL: 5,550–5,562 ftMD &amp; 5,620–5,631 ftMD) prior zone change.</li>
-                        <li>Execute zone change to target interval LTAF: 5,502–5,512 ftMD.</li>
-                        <li>Conduct FGS with EMR (bomb hanger @4,811 ftMD) across newly opened LTAF prior put back online.</li>
+                        <li>Currently producing from CGL: 7184'–7220'MD. Change zone by open SSD at 6671'MD to open upper zone UTAF 2 (6390'–6412'MD) &amp; UTAF 3 (6714'–6724'MD).</li>
+                        <li>Conduct pressure survey commingle zone CGL, UTAF 2 &amp; UTAF 3.</li>
                     </ul>
                 </div>
                 <div class="well-meta">
-                    <span>📅 Nov 25 – Nov 28</span>
-                    <span>📍 Change Zone (Middle → Upper)</span>
+                    <span>📅 Dec 01 – Dec 05</span>
+                    <span>📍 Change Zone (CGL → UTAF 2 &amp; 3)</span>
                 </div>
                 <div class="activity-timeline">
-                    <div class="activity-item"><span class="activity-date">Nov 25</span><span class="activity-desc">Slickline unit moved from SB-D23 to SB-D12 &amp; set up. Program still routing approval by Jakarta PE.</span></div>
-                    <div class="activity-item"><span class="activity-date">Nov 26</span><span class="activity-desc">Prepare R/U &amp; cut off wire, make new knot.</span></div>
-                    <div class="activity-item"><span class="activity-date">Nov 27</span><span class="activity-desc">Installed scaffolding. R/U lubricator C/W BOP. RIH 2.35" GC (tubing clear to X-Nipple 4811 ftMD), RIH 2.25" GC (tag XN 5587 ftMD), POOH. <span class="highlight">SITP 200 psi, rocking well by pass to flare pit, choke 16/64", WHP 140 psig.</span> Decided FGS to flare only. RIH dummy EMR, POOH. RIH tandem EMR &amp; lubricator hanging 10 min, RIH to target depth 5537 ftMD, conduct 3 min FGS steps. Tandem EMR on depth, shut-in well for PBU program.</span></div>
-                    <div class="activity-item"><span class="activity-date">Nov 28</span><span class="activity-desc">POOH tandem EMR gauge (lubricator hanging 10 min), bleed off pressure SITP 200 psi. Download data, sent to representative company. Instruction from FPE to continue program. Connect line to pressurize tubing by gas lift, tubing max pressure injected 600 psi. <span class="highlight">RIH 2.5" shifting tools close SSD @5537'MD (success)</span>, slack off wire, ensure SSD fully close, POOH. Tools on surface not shear off, T/S fluid level detect ~1270'wlm. L/D lubricator assembly SITP 600 psi.</span></div>
+                    <div class="activity-item"><span class="activity-date">Dec 01</span><span class="activity-desc">Mobilized slickline unit to NEB-100. Plan install scaffolding, move crane, set up slickline unit.</span></div>
+                    <div class="activity-item"><span class="activity-date">Dec 02</span><span class="activity-desc">Installed scaffolding, moved crane, set up slickline unit. RIH GC 2.35" &amp; 2.25" tubing clearance to X &amp; XN nipple, cleared. RIH BO shifting tool open SSD at 6671'MD/6652'WL — jarred down several times, cannot pass thru. Reconfigured string (added stem), re-RIH BO shifting tool — cannot pass thru. BOL well.</span></div>
+                    <div class="activity-item"><span class="activity-date">Dec 03</span><span class="activity-desc">Shut in well SITP 900 psig. Changed tool config 15 ft → 20 ft stem. RIH BO shifting tool open SSD at 6672'MD/6652'WL — jarred down, unsuccess. Re-RIH BO shifting tool — pass thru, <span class="highlight">SITP increase to 1060 psig</span>. BOL well WHP 810, FLP 485, FLT 64°F. Rig down &amp; move unit to NEB#7 pad.</span></div>
+                    <div class="activity-item"><span class="activity-date">Dec 04</span><span class="activity-desc">Conducted test choke <span class="highlight">18/64"A</span>: WHP 670 psi, FLP 490 psi, Gas 234 MSCFD, Cond 0, Fluid 0, Water 0, WC 0%, GOR 15.08, CO₂ 15.08% mol, separator V-140. Test after open SSD.</span></div>
+                    <div class="activity-item"><span class="activity-date">Dec 05</span><span class="activity-desc">Conducted surface MRT: <strong>20/64"A</strong> (WHP 610, FLP 500, Gas 349 MSCFD, Cond 8, GOR 43,625, API 70.2, CO₂ 17.38%); <strong>24/64"A</strong> (WHP 560, FLP 500, Gas 414 MSCFD, Cond 18, GOR 23,000, API 69.3, CO₂ 18.20%); <strong>28/64"A</strong> (WHP 530, FLP 500, Gas 416 MSCFD, Cond 8, GOR 52,000, API 68.1, CO₂ 18.28%). <span class="highlight">Reduced choke back to 24/64"</span>. Plan conduct test.</span></div>
+                </div>
+                <div class="well-image">
+                    <img src="image/NEB-100.png" alt="NEB-100 Test">
+                    <div class="caption">📊 Hasil testing NEB-100 — December 2026</div>
                 </div>
                 <div class="plan-section"><strong>📌 Plan:</strong>
                     <ul>
-                        <li>RIH plug &amp; prong at 5537'MD.</li>
-                        <li>Continue tubing punch at 5470'MD program.</li>
+                        <li>Conduct test with choke 24/64".</li>
                     </ul>
                 </div>
             </div>
         </div>
 
-        <!-- SB-D23 -->
-        <div class="well-card" data-name="SB-D23" data-status="Monitoring">
+        <!-- SB-1 -->
+        <div class="well-card" data-name="SB-1" data-status="Slickline-ongoing">
             <div class="well-header" onclick="toggleWell(this)">
-                <h2>🛢️ SB-D23 <small style="font-size:13px;font-weight:400;opacity:.8;">(Change Zone)</small></h2>
+                <h2>🛢️ SB-1 <small style="font-size:13px;font-weight:400;opacity:.8;">(Change Zone)</small></h2>
                 <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
                     <div class="badge-group">
-                        <span class="badge status-monitoring">● Monitoring</span>
+                        <span class="badge status-slickline">● Slickline-ongoing</span>
                     </div>
                     <span class="toggle-icon">▼</span>
                 </div>
@@ -319,31 +343,23 @@
                 <div class="objective">
                     <strong>Objective:</strong>
                     <ul>
-                        <li>Conduct FGS at existing GUF-16: 4298–4318'MD (20') prior change zone.</li>
-                        <li>Conduct change zone to LTAF Cgl: 4792'–4825'MD (33').</li>
-                        <li>Conduct FGS EMR @4790'MD at existing LTAF Cgl prior put back online.</li>
+                        <li>Conduct pressure survey existing zone 4067'–4075'MD GUF-15.</li>
+                        <li>Open plug &amp; prong and produce commingle 4067'–4075'MD GUF-15 &amp; 4750'–4770'MD CGL.</li>
                     </ul>
                 </div>
                 <div class="well-meta">
-                    <span>📅 Nov 20 – Nov 27</span>
-                    <span>📍 Change Zone (GUF-16 → LTAF Cgl)</span>
+                    <span>📅 Dec 03 – Dec 05</span>
+                    <span>📍 Change Zone (GUF-15 + CGL)</span>
                 </div>
                 <div class="activity-timeline">
-                    <div class="activity-item"><span class="activity-date">Nov 20</span><span class="activity-desc">Arrived on location. <span class="highlight">PCE test 2500 psi hold 10 min</span>, set up S/L tools, waiting scaffolding.</span></div>
-                    <div class="activity-item"><span class="activity-date">Nov 21</span><span class="activity-desc">Scaffolding installed, R/U slickline, shut-in well. RIH 2.35" GC stop 4199'MD, RIH 2.25" GC stop 4845'MD, POOH. Back online to production system. RIH 1.5"×3' stem dummy run FGS @4278'MD, POOH. RIH tandem EMR gauges FGS 3 min steps @4278'MD, POOH. Shut-in well. RIH 2.25" LIB (no liquid), POOH. RIH 2.50" B S/T close SSD @4278'MD (success). Bleed tbg 420→330 psi, no build up. Injected gas lift 330→850 psi. RIH 2.50 BO S/T open SSD @4790'MD, J/D several times, S/T pass through SSD, POOH.</span></div>
-                    <div class="activity-item"><span class="activity-date">Nov 22</span><span class="activity-desc">Line up well into separator 28/64". RIH 1.50"×3' stem dummy FGS @4788'wlm/4790'MD, POOH. RIH 1.25" tandem EMR FGS 3 min steps, hung @4788'wlm/4790'MD to record FBHP. <span class="highlight">Choke 28/64", 32/64", 36/64" every 6 hours.</span> MRT 36/64" continued with LDT 48 hrs without PBU.</span></div>
-                    <div class="activity-item"><span class="activity-date">Nov 23</span><span class="activity-desc">Result MRT 36/64". LDT 36/64" 24 hrs without PBU. Plan POOH EMR Nov 25, re-test after LDT.</span></div>
-                    <div class="activity-item"><span class="activity-date">Nov 24</span><span class="activity-desc">Continue LDT 36/64" without PBU. Plan POOH EMR &amp; re-test after LDT.</span></div>
-                    <div class="activity-item"><span class="activity-date">Nov 25</span><span class="activity-desc">POOH tandem EMR to surface, data sent to FPE. Result re-test after LDT. Slickline job completed on SB-D23 &amp; moved to SB-D12.</span></div>
-                    <div class="activity-item"><span class="activity-date">Nov 26–27</span><span class="activity-desc">Update test after LDT: <span class="highlight">Choke 36/64", WHP 320 psi, FLP 245 psig, Gas 1,235 MCFD, Condensate 16 BCPD, WC 0%, GOR 77,188, API 67.4, CHP 20 psi.</span></span></div>
-                </div>
-                <div class="well-image">
-                    <img src="image/SB-D23.png" alt="SB-D23 Test">
-                    <div class="caption">📊 Hasil testing SB-D23 — November 2026</div>
+                    <div class="activity-item"><span class="activity-date">Dec 03</span><span class="activity-desc">Skid slickline unit to SB-1. Plan install scaffolding &amp; continue slickline program.</span></div>
+                    <div class="activity-item"><span class="activity-date">Dec 04</span><span class="activity-desc">RIH GC 2.35" to X nipple 4015'MD/4022'WL &amp; GC 2.25" to XN nipple top of prong 4696'MD/4703'WL, tubing cleared. Unload well from <span class="highlight">SITP 160 psig</span> with wide open choke (pressure unstable 20–100 psig), reduce choke gradually to 20/64"A got WHP 200 psig. Switch to system V-100 WB PPF: WHP/FLP/FLT 150/140 psig/86°F.</span></div>
+                    <div class="activity-item"><span class="activity-date">Dec 05</span><span class="activity-desc">RIH dummy, line up SB-1 to test separator choke 20/64". RIH EMR with FGS step &amp; hang EMR for FBHP. Result: <span class="highlight">0 MCFD, no liquid</span>, stopped FBHP (only 1 hr). Continue SBHP until tomorrow (~16 hrs instead of 24 hrs).</span></div>
                 </div>
                 <div class="plan-section"><strong>📌 Plan:</strong>
                     <ul>
-                        <li>Slickline job completed, unit moved to SB-D12.</li>
+                        <li>POOH EMR with SGS step.</li>
+                        <li>POOH plug &amp; prong &amp; FBHP survey commingle. If no flow, SBHP only.</li>
                     </ul>
                 </div>
             </div>
@@ -363,21 +379,26 @@
             <div class="well-body">
                 <div class="objective"><strong>Objective:</strong> HPU commissioning after well service (contractor change from PT FMB to PT UNISAT).</div>
                 <div class="well-meta">
-                    <span>📅 Nov 23 – Nov 28</span>
+                    <span>📅 Nov 23 – Dec 05</span>
                     <span>📍 HPU Commissioning</span>
                 </div>
                 <div class="activity-timeline">
                     <div class="activity-item"><span class="activity-date">Nov 23</span><span class="activity-desc">Completed well service by rig. Plan inspect generator &amp; power pack at Unisat yard Betara, install wellhead spool by Prod Ops.</span></div>
-                    <div class="activity-item"><span class="activity-date">Nov 24</span><span class="activity-desc">Inspection generator, fuel tank, visual check power pack. Fuel tank de-rusted &amp; repaint. Plan running test power pack at Unisat yard. Wellhead spool not installed yet (civil manual digging control box).</span></div>
-                    <div class="activity-item"><span class="activity-date">Nov 25</span><span class="activity-desc">Running test power pack at contractor yard Betara, <span class="highlight">OK</span>. Close finding on generator &amp; power pack. Civil digging control box.</span></div>
-                    <div class="activity-item"><span class="activity-date">Nov 26</span><span class="activity-desc">Power pack &amp; generator moved to Panen-D4, unloading &amp; set up unit, install HPU. Wellhead spool installed by Prod Ops, need pipe support modification.</span></div>
+                    <div class="activity-item"><span class="activity-date">Nov 24</span><span class="activity-desc">Inspection generator, fuel tank, visual check power pack. Fuel tank de-rusted &amp; repaint. Wellhead spool not installed yet (civil manual digging control box).</span></div>
+                    <div class="activity-item"><span class="activity-date">Nov 25</span><span class="activity-desc">Running test power pack at contractor yard Betara, <span class="highlight">OK</span>. Close finding on generator &amp; power pack.</span></div>
+                    <div class="activity-item"><span class="activity-date">Nov 26</span><span class="activity-desc">Power pack &amp; generator moved to Panen-D4, unloading &amp; set up unit, install HPU. Wellhead spool installed, need pipe support modification.</span></div>
                     <div class="activity-item"><span class="activity-date">Nov 27</span><span class="activity-desc">Fuel tank arrived. Continue HPE equipment installation (cable connected, grounding) &amp; running test genset prior commissioning.</span></div>
-                    <div class="activity-item"><span class="activity-date">Nov 28</span><span class="activity-desc">Running test power pack &amp; genset upstroke/downstroke. Continue waiting modification pipe support &amp; wellhead spool complete, final inspection before commissioning <span class="highlight">est. 29 Nov – 1 Dec 2026</span>.</span></div>
+                    <div class="activity-item"><span class="activity-date">Nov 28</span><span class="activity-desc">Running test power pack &amp; genset upstroke/downstroke. Waiting modification pipe support &amp; wellhead spool, final inspection est. 29 Nov–1 Dec.</span></div>
+                    <div class="activity-item"><span class="activity-date">Nov 29–30</span><span class="activity-desc">Fabshop Betara measured elevation of wellhead spool. Spool dismantled by Prod Ops, mobilized to Fabshop for minor modification (est. complete Dec 2).</span></div>
+                    <div class="activity-item"><span class="activity-date">Dec 01</span><span class="activity-desc">Modification of wellhead spool completed. Plan mobilize to Panen-D4, install &amp; commissioning HPU. Potential 40–80 BOPD refer to 2 last test.</span></div>
+                    <div class="activity-item"><span class="activity-date">Dec 02</span><span class="activity-desc">Wellhead spool installation completed. Plan commissioning.</span></div>
+                    <div class="activity-item"><span class="activity-date">Dec 03</span><span class="activity-desc">Assessment prior commissioning found minor outstanding: hazard sticker &amp; HPU tower grounding. Completed hazard sticker. Plan install grounding, re-assessment &amp; commissioning HPU.</span></div>
+                    <div class="activity-item"><span class="activity-date">Dec 04</span><span class="activity-desc">Final assessment done. <span class="highlight">Commissioning HPU flow to flare pit 3.5 SPM &amp; 120" SL</span>, water flow from sample point. Continue monitor unloading completion fluid (total est. 778 bbls, pump displacement 70% eff, 53 BFPD), est. 14 days unload.</span></div>
+                    <div class="activity-item"><span class="activity-date">Dec 05</span><span class="activity-desc"><span class="highlight">Increase SPM 3.5 → 4</span> (pump displacement eff 70%, 63 BFPD, est. unload only 12 days). Continue unloading completion fluid 100% WC. Remaining 11 days unload.</span></div>
                 </div>
                 <div class="plan-section"><strong>📌 Plan:</strong>
                     <ul>
-                        <li>Modification pipe support &amp; wellhead spool.</li>
-                        <li>Final inspection before commissioning.</li>
+                        <li>Continue monitor unloading completion fluid (est. 11 days remaining).</li>
                     </ul>
                 </div>
             </div>
@@ -397,63 +418,24 @@
             <div class="well-body">
                 <div class="objective"><strong>Objective:</strong> Well service by rig completed, plan install wellhead spool &amp; SRP.</div>
                 <div class="well-meta">
-                    <span>📅 Nov 23 – Nov 28</span>
-                    <span>📍 After Well Service</span>
+                    <span>📅 Nov 23 – Dec 05</span>
+                    <span>📍 After Well Service · SRP Re-install</span>
                 </div>
                 <div class="activity-timeline">
-                    <div class="activity-item"><span class="activity-date">Nov 23</span><span class="activity-desc">Well service program by rig completed. Rig down &amp; mobilization in progress.</span></div>
-                    <div class="activity-item"><span class="activity-date">Nov 24</span><span class="activity-desc">Rig down &amp; mobilization in progress.</span></div>
-                    <div class="activity-item"><span class="activity-date">Nov 25</span><span class="activity-desc">30% mobilization NB-3.</span></div>
-                    <div class="activity-item"><span class="activity-date">Nov 26</span><span class="activity-desc">61% rig mobilization NB-3.</span></div>
-                    <div class="activity-item"><span class="activity-date">Nov 27</span><span class="activity-desc"><span class="highlight">100% rig mobilization from NB-3.</span></span></div>
-                    <div class="activity-item"><span class="activity-date">Nov 28</span><span class="activity-desc">Coordinated with Project team to re-install SRP (est. 1 week) &amp; Prod Ops to re-install wellhead spool <span class="highlight">est. Nov 29</span>. Continue monitor progress.</span></div>
+                    <div class="activity-item"><span class="activity-date">Nov 23–26</span><span class="activity-desc">Well service by rig completed. Rig down &amp; equipment mobilization progress 61%.</span></div>
+                    <div class="activity-item"><span class="activity-date">Nov 27</span><span class="activity-desc"><span class="highlight">100% rig mobilization from NB-3.</span> Continue preparation to install wellhead spool &amp; SRP.</span></div>
+                    <div class="activity-item"><span class="activity-date">Nov 28</span><span class="activity-desc">Coordinated with Project team re-install SRP (~1 week) &amp; Prod Ops re-install wellhead spool est. Nov 29.</span></div>
+                    <div class="activity-item"><span class="activity-date">Nov 29</span><span class="activity-desc">WO to related department for SRP re-installation created by Production Ops with COA from Project Dept. Wellhead spool re-installation waiting civil manual digging control box.</span></div>
+                    <div class="activity-item"><span class="activity-date">Nov 30</span><span class="activity-desc">Still waiting Civil team for manually digging control box.</span></div>
+                    <div class="activity-item"><span class="activity-date">Dec 01</span><span class="activity-desc">Manual digging control box completed. Plan mobilize back loader prior install SRP, then install wellhead spool prior commissioning SRP. Potential 180 BOPD refer well test Oct 11, 2026.</span></div>
+                    <div class="activity-item"><span class="activity-date">Dec 02</span><span class="activity-desc">Digging prior install skid SRP completed. Continue install SRP.</span></div>
+                    <div class="activity-item"><span class="activity-date">Dec 03</span><span class="activity-desc">Skid installation completed. In progress install SRP. Est. commissioning Dec 5 or 6.</span></div>
+                    <div class="activity-item"><span class="activity-date">Dec 04–05</span><span class="activity-desc">Continue progress install SRP. <span class="highlight">Est. commissioning Dec 7.</span></span></div>
                 </div>
                 <div class="plan-section"><strong>📌 Plan:</strong>
                     <ul>
-                        <li>Install wellhead spool (est. Nov 29).</li>
-                        <li>Re-install SRP (est. 1 week).</li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-
-        <!-- GE-70 -->
-        <div class="well-card" data-name="GE-70" data-status="Monitoring">
-            <div class="well-header" onclick="toggleWell(this)">
-                <h2>🛢️ GE-70 <small style="font-size:13px;font-weight:400;opacity:.8;">(Acidizing &amp; Kick Off N2)</small></h2>
-                <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
-                    <div class="badge-group">
-                        <span class="badge status-monitoring">● Monitoring</span>
-                    </div>
-                    <span class="toggle-icon">▼</span>
-                </div>
-            </div>
-            <div class="well-body">
-                <div class="objective"><strong>Objective:</strong> Conduct acidizing &amp; nitrogen kick off.</div>
-                <div class="well-meta">
-                    <span>📅 Nov 12 – Nov 26</span>
-                    <span>📍 Acidizing &amp; N2 Kick Off</span>
-                </div>
-                <div class="activity-timeline">
-                    <div class="activity-item"><span class="activity-date">Nov 12–16</span><span class="activity-desc">Mobilize &amp; set up CTU from SB-D17, maintain CTU &amp; BOP waiting program. N2 remaining 586 gal (ordered 6000 gal).</span></div>
-                    <div class="activity-item"><span class="activity-date">Nov 17</span><span class="activity-desc">R/U cross over, flow tee, BOP. N/U BOP, rig up pumping line. Fill brine 137 bbls, chemical &amp; N2 (4000 gal) on location. Plan R/U injector, F/T BHA &amp; nozzle, P/T stack up.</span></div>
-                    <div class="activity-item"><span class="activity-date">Nov 18</span><span class="activity-desc">F/T BHA 0.4–1.2 bpm good. N/U injector, P/T BOP. RIH CT to 5766 ft (TOS) pumping hi-vis &amp; brine. POOH to 5733 ft. Tag solid 5767–5768 ft. Accum. pumping 100 bbls. N/D injector &amp; disconnect BHA.</span></div>
-                    <div class="activity-item"><span class="activity-date">Nov 19</span><span class="activity-desc">RIH CT to 5742 ft. Mixing acid. <span class="highlight">Pump acid 1 bpm, circ press 495 psi, WHP 29 psi.</span> Soaking 1 hr, POOH CT. Line up annulus, pump brine 0.4–1 bpm, pressure up to 1700 psi (42 bbls). Pump soda ash 10 bbls + brine 20 bbls to flare pit.</span></div>
-                    <div class="activity-item"><span class="activity-date">Nov 20</span><span class="activity-desc">RIH CT 1000–5767 ft. Pump N2 350 scfm @3000 ft, WHP 14.5 psi. Various RIH/POOH, return gas &amp; fluid. N2 usage 966 gal, remaining 3034 gal. Continue N2 kick off.</span></div>
-                    <div class="activity-item"><span class="activity-date">Nov 21</span><span class="activity-desc">WHP 220 psi. RIH CT 0–5500 ft, pump N2 350 scfm @3000 ft. Fluid surface pH 9. Continue kick off.</span></div>
-                    <div class="activity-item"><span class="activity-date">Nov 22</span><span class="activity-desc">SITP 610→30 psi (bleed off 35 min). Open swab, RIH 0–4000 ft, pump N2 300 scfm @4000 ft. <span class="highlight">Switched well to system, choke 28/64".</span> Plan well test Gemah-70 by separator V-114 after CTU.</span></div>
-                    <div class="activity-item"><span class="activity-date">Nov 23</span><span class="activity-desc">Separator arrived on location. Test &amp; sampling on CTU program. Plan re-test while waiting man power availability.</span></div>
-                    <div class="activity-item"><span class="activity-date">Nov 24</span><span class="activity-desc">Re-test welltest result: <span class="highlight">U2 (5,776–5,784' MD) &amp; M18 (5,830–5,839' MD).</span> Continue monitoring well performance while parallel coordination with Jakarta PE for next CTU program.</span></div>
-                    <div class="activity-item"><span class="activity-date">Nov 25</span><span class="activity-desc">Plan unload well to flare pit &amp; conduct well test.</span></div>
-                    <div class="activity-item"><span class="activity-date">Nov 26</span><span class="activity-desc">Result test after unload to flare pit: <span class="highlight">Choke 28/64", WHP/SITP 280/190 psig, Gas 3,740 MCFD, Oil 5 BBL, WC 75%, API 39.7, Chloride 5,000.</span> Plan move CTU to BDSi yard for NDT/MPI &amp; hydrotest treating iron &amp; maintenance.</span></div>
-                </div>
-                <div class="well-image">
-                    <img src="image/GE-70.png" alt="GE-70 Test">
-                    <div class="caption">📊 Hasil testing GE-70 — November 2026</div>
-                </div>
-                <div class="plan-section"><strong>📌 Plan:</strong>
-                    <ul>
-                        <li>Move CTU to BDSi yard for NDT/MPI, hydrotest treating iron &amp; maintenance.</li>
+                        <li>Continue install SRP.</li>
+                        <li>Commissioning est. Dec 7.</li>
                     </ul>
                 </div>
             </div>
@@ -473,7 +455,7 @@
             <div class="well-body">
                 <div class="objective"><strong>Objective:</strong> Divert GE-69 (intermittent flow to BGP) → GE GRF during test with lower pressure system, well flow stable ~0.8 MMCFD. Jumper GE-69 to oil manifold utilizing ex GE-28 slot manifold.</div>
                 <div class="well-meta">
-                    <span>📅 Nov 06 – Nov 28</span>
+                    <span>📅 Nov 06 – Dec 01</span>
                     <span>📍 Flowline Modification</span>
                 </div>
                 <div class="activity-timeline">
@@ -483,13 +465,37 @@
                     <div class="activity-item"><span class="activity-date">Nov 17–19</span><span class="activity-desc">Plan propose assessment market survey to Fabshop.</span></div>
                     <div class="activity-item"><span class="activity-date">Nov 21–23</span><span class="activity-desc">Routing approval justification for cash advance prior purchase shortage material.</span></div>
                     <div class="activity-item"><span class="activity-date">Nov 24</span><span class="activity-desc">Continue routing approval cash advance (signed by Accounting &amp; Cost Control). Continue to FAS &amp; FM prior Jakarta.</span></div>
-                    <div class="activity-item"><span class="activity-date">Nov 25–28</span><span class="activity-desc">Cash advance routing approval already in Jakarta, continue monitoring process.</span></div>
+                    <div class="activity-item"><span class="activity-date">Nov 25–30</span><span class="activity-desc">Cash advance routing approval already in Jakarta, continue monitoring process.</span></div>
+                    <div class="activity-item"><span class="activity-date">Dec 01</span><span class="activity-desc">Waiting cash advance transfer from Finance Jakarta, <span class="highlight">est. Dec 3–4</span>. Parallel discuss with Fabshop to continue purchasing.</span></div>
                 </div>
                 <div class="plan-section"><strong>📌 Plan:</strong>
                     <ul>
                         <li>Borrow material from Project dept &amp; replace by purchase normal process.</li>
                         <li>Execute modification after material available.</li>
                     </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- ===== WELL TEST REPORT — GALLERY ===== -->
+        <div class="well-card gallery-card" data-name="Well Test Report" data-status="Monitoring">
+            <div class="well-header" onclick="toggleWell(this)">
+                <h2>🖼️ Well Test Report</h2>
+                <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+                    <div class="badge-group">
+                        <span class="badge status-monitoring">● Monitoring</span>
+                    </div>
+                    <span class="toggle-icon">▼</span>
+                </div>
+            </div>
+            <div class="well-body">
+                <div class="welltest-full">
+                    <img src="image/Welltest.png" alt="Well Test Report"
+                         onerror="this.style.display='none';this.nextElementSibling.style.display='block';">
+                    <div class="gallery-placeholder" style="display:none;">
+                        📷 Gambar belum tersedia<br><code>image/Welltest.png</code>
+                    </div>
+                    <div class="gallery-caption">📊 Well Test Report — December 2026</div>
                 </div>
             </div>
         </div>
@@ -501,7 +507,7 @@
 
         <hr>
         <div class="footer">
-            📄 Daily Activity Report · Field Production Engineering · Updated November 28, 2026
+            📄 Daily Activity Report · Field Production Engineering · Updated December 05, 2026
         </div>
 
     </div>
